@@ -1,0 +1,42 @@
+# 密钥类环境文件（.env.example 模板仍需提交）
+.env
+.env.*
+!.env.example
+# .env 的任意本地副本（如「xx - 副本.env」）一律忽略，防密钥误入库
+*.env
+
+# Python 运行产物（任意层级）
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+
+# 前端依赖与构建产物
+node_modules/
+front/dist/
+/web/
+
+# 项目根下的运行期目录（以 / 开头，只匹配项目根，不影响包内同名目录）
+/logs/
+/output/
+/reports/
+/data/
+/temp/
+
+# PyInstaller 打包产物
+/build/xunjian/
+/build/xunjian-slim/
+/dist/
+
+# var/ 下只跟踪随仓库分发的示例公司信息库与示例公司名单；
+# 运行期数据库、RAG 案例索引、向量模型权重等体积较大或可重建的内容全部忽略
+var/*
+!var/mineru_testset/
+var/mineru_testset/*
+!var/mineru_testset/mineru_testset_content.sqlite3
+!var/mineru_testset/sample_companies.csv
+
+*.sqlite3-shm
+*.sqlite3-wal
+*.zip
+*.tar.xz

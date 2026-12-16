@@ -1,0 +1,112 @@
+{
+  "cut": "2023-12-31",
+  "elapsed_sec": 12.0,
+  "results": [
+    {
+      "tag": "H1_eoy2023",
+      "n_feat": 89,
+      "n_train": 11281,
+      "n_train_pos": 1337,
+      "n_val": 3420,
+      "n_test": 3455,
+      "thresholds": {
+        "global": 0.2604,
+        "annual": 0.3097,
+        "q1": 0.2905
+      },
+      "eval": {
+        "auc": 0.6483,
+        "ap": 0.0863,
+        "f1_opt": 0.1429,
+        "top10_cov": 23.6559,
+        "n": 3455,
+        "pos": 93,
+        "f1": 0.1418
+      },
+      "focus": {
+        "fy_te": {
+          "rank": 72,
+          "gain": 0.0013,
+          "annual_rank": 76
+        },
+        "hist_type_annual": {
+          "rank": 3,
+          "gain": 0.6956,
+          "annual_rank": 4
+        },
+        "hist_recency_weighted": {
+          "rank": 5,
+          "gain": 0.3565,
+          "annual_rank": 3
+        }
+      },
+      "top5": [
+        "hist_type_attention",
+        "report_type_te",
+        "hist_type_annual",
+        "hist_inquiry_count",
+        "hist_recency_weighted"
+      ],
+      "annual_top5": [
+        "hist_inquiry_count",
+        "hist_type_attention",
+        "hist_recency_weighted",
+        "hist_type_annual",
+        "hist_cnt_bucket_te"
+      ]
+    },
+    {
+      "tag": "H2_eoy2023_oof",
+      "n_feat": 89,
+      "n_train": 11281,
+      "n_train_pos": 1337,
+      "n_val": 3420,
+      "n_test": 3455,
+      "thresholds": {
+        "global": 0.3193,
+        "annual": 0.2497,
+        "q1": 0.404
+      },
+      "eval": {
+        "auc": 0.6796,
+        "ap": 0.0821,
+        "f1_opt": 0.1493,
+        "top10_cov": 23.6559,
+        "n": 3455,
+        "pos": 93,
+        "f1": 0.1406
+      },
+      "focus": {
+        "fy_te": {
+          "rank": 66,
+          "gain": 0.012,
+          "annual_rank": 76
+        },
+        "hist_type_annual": {
+          "rank": 3,
+          "gain": 0.6895,
+          "annual_rank": 5
+        },
+        "hist_recency_weighted": {
+          "rank": 5,
+          "gain": 0.3925,
+          "annual_rank": 2
+        }
+      },
+      "top5": [
+        "hist_type_attention",
+        "report_type_te",
+        "hist_type_annual",
+        "hist_inquiry_count",
+        "hist_recency_weighted"
+      ],
+      "annual_top5": [
+        "hist_inquiry_count",
+        "hist_recency_weighted",
+        "hist_type_attention",
+        "hist_cnt_bucket_te",
+        "hist_type_annual"
+      ]
+    }
+  ]
+}

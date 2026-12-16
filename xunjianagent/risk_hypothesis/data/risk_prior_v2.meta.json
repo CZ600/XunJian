@@ -1,0 +1,59 @@
+{
+  "generated_at": "2026-08-25T22:13:29",
+  "caliber": "v2 双臂对数比：β = log(P_agent(TAG|问询公司) / P_agent(TAG|未问询公司))，公司级 Jeffreys 平滑 (n+0.5)/(N+1)，TAG 向一级分类锚收缩。两臂同一测量过程（anchor=2022、dots3-note-prev、正式管线）；材料口径：本批 35 家 PDF 直读（PyMuPDF 索引与回源），先导 8 家 docx，两臂对称混合。绝对量级有意义（>0 偏正例臂），不中心化",
+  "samples": {
+    "positive_arm": {
+      "total": 23,
+      "batch_2026": 20,
+      "pilot_strict": [
+        "000005",
+        "000038",
+        "002387"
+      ]
+    },
+    "negative_arm": {
+      "total": 18,
+      "batch_2026": 14,
+      "pilot": [
+        "000726",
+        "002399",
+        "002440",
+        "002461"
+      ]
+    },
+    "pilot_000036_sensitivity_only": true
+  },
+  "parameters": {
+    "jeffreys_alpha": 0.5,
+    "shrink_k": 20,
+    "sensitivity_ks": [
+      10,
+      20,
+      40
+    ]
+  },
+  "column_semantics": {
+    "n_docs": "正例臂出现该 TAG 的公司数",
+    "n_companies": "双臂合计出现该 TAG 的公司数",
+    "p_composition": "正例臂出现率 P_agent(TAG|问询公司)",
+    "beta_raw": "log(P_pos/P_neg) 未收缩",
+    "beta": "向分类锚收缩后（在线消费值）"
+  },
+  "limitations": [
+    "正例臂含官方 Test split 公司（案例库锚定），54 低维参数过拟合风险可忽略",
+    "两臂样本量 20 量级，单 TAG CI 宽（见报告），β 供方向参考",
+    "q 无区分度（先导全 1.0），在线 Δ=β·q 退化为硬计数加权",
+    "本批 PDF 直读与先导 docx 混合（两臂对称），meta 声明见 caliber"
+  ],
+  "sources": {
+    "batch_records": "output\\dual_arm_annotation_v2\\records_all.jsonl",
+    "pilot_positive_records": "output\\positive_annotation_v2\\records.jsonl",
+    "pilot_negative_records": "output\\negative_annotation_v2\\records.jsonl"
+  },
+  "stats": {
+    "distinct_tags_positive": 11,
+    "distinct_tags_negative": 12,
+    "tag_jaccard_between_arms": 0.353,
+    "batch_off_catalog_tags": 0
+  }
+}

@@ -1,0 +1,1230 @@
+{
+  "generated_at": "2026-08-26T01:18:11",
+  "seed": 20260826,
+  "incremental_exclusion": {
+    "records": [
+      "output\\dual_arm_annotation_v2\\records_all.jsonl",
+      "output\\dual_arm_annotation_v2\\shard_a\\records.jsonl",
+      "output\\dual_arm_annotation_v2\\shard_b\\records.jsonl",
+      "output\\dual_arm_annotation_v2\\finish\\records.jsonl",
+      "output\\dual_arm_annotation_v2\\final2\\records.jsonl"
+    ],
+    "failed_progress": [
+      "output\\dual_arm_annotation_v2\\progress.json",
+      "output\\dual_arm_annotation_v2\\shard_a\\progress.json",
+      "output\\dual_arm_annotation_v2\\shard_b\\progress.json",
+      "output\\dual_arm_annotation_v2\\finish\\progress.json",
+      "output\\dual_arm_annotation_v2\\final2\\progress.json"
+    ],
+    "excluded_codes": [
+      "000017",
+      "000413",
+      "000504",
+      "000525",
+      "000566",
+      "000633",
+      "000707",
+      "000806",
+      "000953",
+      "000961",
+      "000981",
+      "002058",
+      "002118",
+      "002122",
+      "002157",
+      "002178",
+      "002224",
+      "002255",
+      "002309",
+      "002313",
+      "002325",
+      "002749",
+      "300580",
+      "300596",
+      "300861",
+      "300976",
+      "301006",
+      "301019",
+      "301037",
+      "301177",
+      "600332",
+      "600572",
+      "600885",
+      "603317",
+      "688036",
+      "688175",
+      "688385",
+      "837242"
+    ]
+  },
+  "caliber": "issue 06 小规模双臂：官方 split Train-only；正例锚=2022年报问询函(letter_year=2022,letter_type=年报问询函)+docx_output2022年报可抽池；负例=Train is_risky=0 零案例库污染；两臂统一anchor=2022、材料PDF直读（PyMuPDF，不做pdf2docx）；先导8家排除（记录并入重算）；负例配额对齐正例入选20家行业分布",
+  "targets": {
+    "positive": {
+      "selected": 20,
+      "reserve": 5
+    },
+    "negative": {
+      "selected": 15,
+      "reserve": 5
+    }
+  },
+  "sources": {
+    "official_labels": {
+      "path": "dataset_split_official.csv",
+      "n_train_positive": 1092,
+      "n_train_negative": 277
+    },
+    "case_db": {
+      "n_inquired": 1566,
+      "n_annual_letter_2022": 284
+    },
+    "pdf_root": "上市公司公告与定期报告数据集"
+  },
+  "pool_stats": {
+    "positive_pool": 169,
+    "negative_pool": 79,
+    "negative_excluded": {
+      "in_case_library": 0,
+      "no_industry": 44,
+      "no_pdf_annual_2022": 131,
+      "pilot": 0
+    },
+    "pdf_annual_2022_total": 1600,
+    "pilot_excluded": [
+      "000005",
+      "000036",
+      "000038",
+      "000726",
+      "002387",
+      "002399",
+      "002440",
+      "002461"
+    ]
+  },
+  "sampling": {
+    "positive_base": "Train 正例行业分布（样本表 industry）",
+    "negative_base": "正例入选 20 家行业分布（双臂平衡）",
+    "positive_quota": [
+      {
+        "industry": "工业机械",
+        "pool": 14,
+        "selected": 3
+      },
+      {
+        "industry": "中药",
+        "pool": 5,
+        "selected": 1
+      },
+      {
+        "industry": "信息科技咨询与其它服务",
+        "pool": 3,
+        "selected": 1
+      },
+      {
+        "industry": "基础化工",
+        "pool": 4,
+        "selected": 1
+      },
+      {
+        "industry": "服装、服饰与奢侈品",
+        "pool": 9,
+        "selected": 1
+      },
+      {
+        "industry": "建筑与工程",
+        "pool": 5,
+        "selected": 1
+      },
+      {
+        "industry": "食品加工与肉类",
+        "pool": 9,
+        "selected": 1
+      },
+      {
+        "industry": "通信设备",
+        "pool": 4,
+        "selected": 1
+      },
+      {
+        "industry": "电气部件与设备",
+        "pool": 4,
+        "selected": 1
+      },
+      {
+        "industry": "半导体产品",
+        "pool": 5,
+        "selected": 1
+      },
+      {
+        "industry": "西药",
+        "pool": 3,
+        "selected": 1
+      },
+      {
+        "industry": "电子元件",
+        "pool": 3,
+        "selected": 1
+      },
+      {
+        "industry": "金属非金属",
+        "pool": 5,
+        "selected": 1
+      },
+      {
+        "industry": "特种化工",
+        "pool": 2,
+        "selected": 1
+      },
+      {
+        "industry": "化肥与农用化工",
+        "pool": 2,
+        "selected": 1
+      },
+      {
+        "industry": "房地产开发",
+        "pool": 6,
+        "selected": 1
+      },
+      {
+        "industry": "机动车零配件与设备",
+        "pool": 5,
+        "selected": 1
+      },
+      {
+        "industry": "生物科技",
+        "pool": 3,
+        "selected": 1
+      },
+      {
+        "industry": "复合型公用事业",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "医疗保健用品",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "公路与铁路",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "燃气",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "啤酒",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "环境与设施服务",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "重型电气设备",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "房地产经营公司",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "家用电器",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "保健护理设施",
+        "pool": 3,
+        "selected": 0
+      },
+      {
+        "industry": "石油天然气设备与服务",
+        "pool": 3,
+        "selected": 0
+      },
+      {
+        "industry": "汽车零售",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "保健护理服务",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "建筑产品",
+        "pool": 3,
+        "selected": 0
+      },
+      {
+        "industry": "纸包装",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "白酒与葡萄酒",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "餐馆",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "技术产品经销商",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "互联网软件与服务",
+        "pool": 4,
+        "selected": 0
+      },
+      {
+        "industry": "家庭娱乐软件",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "建材",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "电子设备和仪器",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "纺织品",
+        "pool": 3,
+        "selected": 0
+      },
+      {
+        "industry": "房地产服务",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "新能源发电业者",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "黄金",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "铝",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "专卖店",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "办公服务与用品",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "水务",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "贸易公司与工业品经销商",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "医疗保健设备",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "航天航空与国防",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "应用软件",
+        "pool": 3,
+        "selected": 0
+      },
+      {
+        "industry": "金属与玻璃容器",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "煤炭与消费用燃料",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "石油天然气勘探与生产",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "电影与娱乐",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "消费电子产品",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "投资银行业与经纪业",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "酒店、度假村与豪华游轮",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "保健护理产品经销商",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "教育服务",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "钢铁",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "建筑机械与重型卡车",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "有线和卫星电视",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "互联网零售",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "百货商店",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "资产管理与托管银行",
+        "pool": 1,
+        "selected": 0
+      }
+    ],
+    "positive_reserve_quota": [
+      {
+        "industry": "工业机械",
+        "pool": 14,
+        "selected": 1
+      },
+      {
+        "industry": "基础化工",
+        "pool": 4,
+        "selected": 1
+      },
+      {
+        "industry": "食品加工与肉类",
+        "pool": 9,
+        "selected": 1
+      },
+      {
+        "industry": "电气部件与设备",
+        "pool": 4,
+        "selected": 1
+      },
+      {
+        "industry": "机动车零配件与设备",
+        "pool": 5,
+        "selected": 1
+      },
+      {
+        "industry": "中药",
+        "pool": 5,
+        "selected": 0
+      },
+      {
+        "industry": "复合型公用事业",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "信息科技咨询与其它服务",
+        "pool": 3,
+        "selected": 0
+      },
+      {
+        "industry": "医疗保健用品",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "公路与铁路",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "服装、服饰与奢侈品",
+        "pool": 9,
+        "selected": 0
+      },
+      {
+        "industry": "燃气",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "建筑与工程",
+        "pool": 5,
+        "selected": 0
+      },
+      {
+        "industry": "啤酒",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "通信设备",
+        "pool": 4,
+        "selected": 0
+      },
+      {
+        "industry": "半导体产品",
+        "pool": 5,
+        "selected": 0
+      },
+      {
+        "industry": "西药",
+        "pool": 3,
+        "selected": 0
+      },
+      {
+        "industry": "环境与设施服务",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "电子元件",
+        "pool": 3,
+        "selected": 0
+      },
+      {
+        "industry": "重型电气设备",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "房地产经营公司",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "家用电器",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "金属非金属",
+        "pool": 5,
+        "selected": 0
+      },
+      {
+        "industry": "特种化工",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "化肥与农用化工",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "保健护理设施",
+        "pool": 3,
+        "selected": 0
+      },
+      {
+        "industry": "石油天然气设备与服务",
+        "pool": 3,
+        "selected": 0
+      },
+      {
+        "industry": "房地产开发",
+        "pool": 6,
+        "selected": 0
+      },
+      {
+        "industry": "汽车零售",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "保健护理服务",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "建筑产品",
+        "pool": 3,
+        "selected": 0
+      },
+      {
+        "industry": "纸包装",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "白酒与葡萄酒",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "餐馆",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "技术产品经销商",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "互联网软件与服务",
+        "pool": 4,
+        "selected": 0
+      },
+      {
+        "industry": "家庭娱乐软件",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "建材",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "电子设备和仪器",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "纺织品",
+        "pool": 3,
+        "selected": 0
+      },
+      {
+        "industry": "房地产服务",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "新能源发电业者",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "黄金",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "铝",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "专卖店",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "办公服务与用品",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "水务",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "贸易公司与工业品经销商",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "生物科技",
+        "pool": 3,
+        "selected": 0
+      },
+      {
+        "industry": "医疗保健设备",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "航天航空与国防",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "应用软件",
+        "pool": 3,
+        "selected": 0
+      },
+      {
+        "industry": "金属与玻璃容器",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "煤炭与消费用燃料",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "石油天然气勘探与生产",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "电影与娱乐",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "消费电子产品",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "投资银行业与经纪业",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "酒店、度假村与豪华游轮",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "保健护理产品经销商",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "教育服务",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "钢铁",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "建筑机械与重型卡车",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "有线和卫星电视",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "互联网零售",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "百货商店",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "资产管理与托管银行",
+        "pool": 1,
+        "selected": 0
+      }
+    ],
+    "negative_quota": [
+      {
+        "industry": "工业机械",
+        "pool": 9,
+        "selected": 3
+      },
+      {
+        "industry": "半导体产品",
+        "pool": 3,
+        "selected": 1
+      },
+      {
+        "industry": "机动车零配件与设备",
+        "pool": 2,
+        "selected": 1
+      },
+      {
+        "industry": "西药",
+        "pool": 3,
+        "selected": 1
+      },
+      {
+        "industry": "电子元件",
+        "pool": 5,
+        "selected": 1
+      },
+      {
+        "industry": "建筑与工程",
+        "pool": 2,
+        "selected": 1
+      },
+      {
+        "industry": "航天航空与国防",
+        "pool": 2,
+        "selected": 1
+      },
+      {
+        "industry": "医疗保健设备",
+        "pool": 3,
+        "selected": 1
+      },
+      {
+        "industry": "特种化工",
+        "pool": 2,
+        "selected": 1
+      },
+      {
+        "industry": "基础化工",
+        "pool": 3,
+        "selected": 1
+      },
+      {
+        "industry": "电气部件与设备",
+        "pool": 3,
+        "selected": 1
+      },
+      {
+        "industry": "金属非金属",
+        "pool": 1,
+        "selected": 1
+      },
+      {
+        "industry": "通信设备",
+        "pool": 1,
+        "selected": 1
+      },
+      {
+        "industry": "电子设备和仪器",
+        "pool": 5,
+        "selected": 0
+      },
+      {
+        "industry": "石油天然气设备与服务",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "区域性银行",
+        "pool": 3,
+        "selected": 0
+      },
+      {
+        "industry": "化纤",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "环境与设施服务",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "海港与服务",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "投资银行业与经纪业",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "鞋类",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "医疗保健用品",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "系统软件",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "个人用品",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "多元化银行",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "新能源发电业者",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "煤炭与消费用燃料",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "建筑机械与重型卡车",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "酒店、度假村与豪华游轮",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "金属与玻璃容器",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "应用软件",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "建材",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "半导体设备",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "水务",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "调查和咨询服务",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "保健护理产品经销商",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "互联网软件与服务",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "白酒与葡萄酒",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "广告",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "多元化保险",
+        "pool": 1,
+        "selected": 0
+      }
+    ],
+    "negative_reserve_quota": [
+      {
+        "industry": "半导体产品",
+        "pool": 3,
+        "selected": 1
+      },
+      {
+        "industry": "工业机械",
+        "pool": 9,
+        "selected": 1
+      },
+      {
+        "industry": "机动车零配件与设备",
+        "pool": 2,
+        "selected": 1
+      },
+      {
+        "industry": "西药",
+        "pool": 3,
+        "selected": 1
+      },
+      {
+        "industry": "建筑与工程",
+        "pool": 2,
+        "selected": 1
+      },
+      {
+        "industry": "电子设备和仪器",
+        "pool": 5,
+        "selected": 0
+      },
+      {
+        "industry": "石油天然气设备与服务",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "区域性银行",
+        "pool": 3,
+        "selected": 0
+      },
+      {
+        "industry": "化纤",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "环境与设施服务",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "电子元件",
+        "pool": 5,
+        "selected": 0
+      },
+      {
+        "industry": "海港与服务",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "投资银行业与经纪业",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "航天航空与国防",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "鞋类",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "医疗保健用品",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "系统软件",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "个人用品",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "医疗保健设备",
+        "pool": 3,
+        "selected": 0
+      },
+      {
+        "industry": "多元化银行",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "新能源发电业者",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "煤炭与消费用燃料",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "建筑机械与重型卡车",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "酒店、度假村与豪华游轮",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "金属与玻璃容器",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "应用软件",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "特种化工",
+        "pool": 2,
+        "selected": 0
+      },
+      {
+        "industry": "基础化工",
+        "pool": 3,
+        "selected": 0
+      },
+      {
+        "industry": "电气部件与设备",
+        "pool": 3,
+        "selected": 0
+      },
+      {
+        "industry": "建材",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "半导体设备",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "水务",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "调查和咨询服务",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "保健护理产品经销商",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "互联网软件与服务",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "金属非金属",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "白酒与葡萄酒",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "广告",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "多元化保险",
+        "pool": 1,
+        "selected": 0
+      },
+      {
+        "industry": "通信设备",
+        "pool": 1,
+        "selected": 0
+      }
+    ],
+    "arm_industry_dist": {
+      "positive_selected": {
+        "中药": 1,
+        "信息科技咨询与其它服务": 1,
+        "化肥与农用化工": 1,
+        "半导体产品": 1,
+        "基础化工": 1,
+        "工业机械": 3,
+        "建筑与工程": 1,
+        "房地产开发": 1,
+        "服装、服饰与奢侈品": 1,
+        "机动车零配件与设备": 1,
+        "特种化工": 1,
+        "生物科技": 1,
+        "电子元件": 1,
+        "电气部件与设备": 1,
+        "西药": 1,
+        "通信设备": 1,
+        "金属非金属": 1,
+        "食品加工与肉类": 1
+      },
+      "negative_selected": {
+        "医疗保健设备": 1,
+        "半导体产品": 1,
+        "基础化工": 1,
+        "工业机械": 3,
+        "建筑与工程": 1,
+        "机动车零配件与设备": 1,
+        "特种化工": 1,
+        "电子元件": 1,
+        "电气部件与设备": 1,
+        "航天航空与国防": 1,
+        "西药": 1,
+        "通信设备": 1,
+        "金属非金属": 1
+      }
+    }
+  },
+  "checks": {
+    "train_only": true,
+    "no_case_library_contamination": true,
+    "no_overlap_between_arms": true,
+    "no_pilot_duplication": true,
+    "all_names_resolved_from_pdf_cover": true
+  }
+}

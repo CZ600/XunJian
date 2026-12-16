@@ -1,0 +1,82 @@
+[project]
+name = "xunjianagent"
+version = "0.1.0"
+description = "询鉴：面向上市公司定期报告的监管问询风险前瞻研判智能体"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "agentscope>=2.0.5",
+    "bm25s>=0.3.13",
+    "fastapi>=0.115",
+    "httpx[socks]>=0.28.1",
+    "jieba>=0.42.1",
+    "lightgbm>=4.0",
+    "mcp>=1.28.1",
+    "opentelemetry-api>=1.36",
+    "pandas>=2.0",
+    "pydantic>=2.10",
+    "python-frontmatter>=1.3.0",
+    "pyyaml>=6.0",
+    "scikit-learn>=1.3",
+    "sentence-transformers>=6.1.0",
+    "sqlite-vec>=0.1.9",
+    "torch>=2.14.1",
+    "uvicorn>=0.34",
+]
+
+[project.optional-dependencies]
+# 离线建库工具链（scripts/indexing）：年报 docx/pdf 解析与公司列表导出。
+# pymupdf 为 AGPL-3.0 许可，仅建库时使用，不进入运行时依赖。
+indexing = [
+    "pymupdf>=1.28.2",
+    "python-docx>=1.2.0",
+    "pypinyin>=0.55.0",
+]
+# 量化模型离线诊断（xunjianagent/LightGBM/code 的 diagnose 与 contribution）。
+model-analysis = [
+    "matplotlib>=3.8",
+    "shap>=0.45",
+]
+
+[project.scripts]
+xunjian = "xunjianagent.user_cli:main"
+xunjian-mcp = "xunjianagent.mcp_server.server:main"
+
+[dependency-groups]
+dev = [
+    "mypy>=2.3.0",
+    "pyinstaller>=6.21.0",
+    "pytest>=9.1.1",
+    "pymupdf>=1.28.2",
+    "python-docx>=1.2.0",
+    "pypinyin>=0.55.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[[tool.uv.index]]
+url = "https://mirrors.aliyun.com/pypi/simple/"
+default = true
+
+# torch 全平台强制 CPU 官方源：PyPI/镜像的 Linux wheel 默认捆绑 CUDA（多占数 GB），
+# 显式指向 CPU 源后 Windows/Linux/macOS 统一解析为 CPU 变体
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[tool.uv]
+package = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["xunjianagent"]
+
+[tool.pytest.ini_options]
+markers = [
+    "real_api: 使用真实 OpenAI 兼容模型端点的集成测试",
+]

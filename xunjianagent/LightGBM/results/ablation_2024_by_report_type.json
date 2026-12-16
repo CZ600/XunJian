@@ -1,0 +1,179 @@
+{
+  "protocol": "同年截面×官方划分, 分报告类型",
+  "elapsed_sec": 7.4,
+  "results": {
+    "2024": {
+      "年报": {
+        "n": 351,
+        "pos": 42,
+        "single": {
+          "auc": 0.8471,
+          "ap": 0.6239,
+          "f1_opt": 0.6,
+          "thr": 0.0978,
+          "f1": 0.4812,
+          "precision": 0.3516,
+          "recall": 0.7619,
+          "top10_cov": 52.381,
+          "n": 351,
+          "pos": 42
+        },
+        "dedicated": {
+          "auc": 0.8495,
+          "ap": 0.6692,
+          "f1_opt": 0.6349,
+          "thr": 0.1108,
+          "f1": 0.449,
+          "precision": 0.3143,
+          "recall": 0.7857,
+          "top10_cov": 54.7619,
+          "n": 351,
+          "pos": 42
+        },
+        "dedicated_top5": [
+          {
+            "feature": "industry_te",
+            "gain": 1571.7
+          },
+          {
+            "feature": "hist_recency_weighted",
+            "gain": 721.4
+          },
+          {
+            "feature": "roa",
+            "gain": 483.4
+          },
+          {
+            "feature": "ak_operating_profit",
+            "gain": 447.4
+          },
+          {
+            "feature": "days_bucket_te",
+            "gain": 438.8
+          }
+        ]
+      },
+      "一季报": {
+        "n": 351,
+        "pos": 40,
+        "single": {
+          "auc": 0.8484,
+          "ap": 0.6176,
+          "f1_opt": 0.5882,
+          "thr": 0.0978,
+          "f1": 0.5,
+          "precision": 0.375,
+          "recall": 0.75,
+          "top10_cov": 52.5,
+          "n": 351,
+          "pos": 40
+        },
+        "dedicated": {
+          "auc": 0.8576,
+          "ap": 0.6437,
+          "f1_opt": 0.6061,
+          "thr": 0.1449,
+          "f1": 0.5306,
+          "precision": 0.4483,
+          "recall": 0.65,
+          "top10_cov": 52.5,
+          "n": 351,
+          "pos": 40
+        },
+        "dedicated_top5": [
+          {
+            "feature": "industry_te",
+            "gain": 995.7
+          },
+          {
+            "feature": "hist_type_annual",
+            "gain": 422.6
+          },
+          {
+            "feature": "ak_operating_profit",
+            "gain": 384.1
+          },
+          {
+            "feature": "roa",
+            "gain": 310.1
+          },
+          {
+            "feature": "hist_recency_weighted",
+            "gain": 283.6
+          }
+        ]
+      },
+      "半年报": {
+        "n": 348,
+        "pos": 2,
+        "single": {
+          "auc": 0.8931,
+          "ap": 0.0397,
+          "f1_opt": 0.0769,
+          "thr": 0.0978,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "top10_cov": 50.0,
+          "n": 348,
+          "pos": 2
+        }
+      },
+      "三季报": {
+        "note": "无 Test 样本"
+      }
+    },
+    "2023_三季报参照": {
+      "三季报": {
+        "n": 349,
+        "pos": 4,
+        "single": {
+          "auc": 0.8913,
+          "ap": 0.0693,
+          "f1_opt": 0.1333,
+          "thr": 0.1411,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "top10_cov": 50.0,
+          "n": 349,
+          "pos": 4
+        },
+        "dedicated": {
+          "auc": 0.9094,
+          "ap": 0.1336,
+          "f1_opt": 0.2857,
+          "thr": 0.5,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "top10_cov": 25.0,
+          "n": 349,
+          "pos": 4
+        },
+        "dedicated_top5": [
+          {
+            "feature": "industry_te",
+            "gain": 152.1
+          },
+          {
+            "feature": "days_since_last_inq",
+            "gain": 134.0
+          },
+          {
+            "feature": "d_rd_intensity",
+            "gain": 129.6
+          },
+          {
+            "feature": "total_revenue_yoy",
+            "gain": 128.9
+          },
+          {
+            "feature": "days_bucket_te",
+            "gain": 128.9
+          }
+        ]
+      }
+    }
+  }
+}

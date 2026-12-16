@@ -1,0 +1,46 @@
+# 版本库与本地工具状态
+.git
+.gitignore
+.agents
+.claude
+.zcode
+.scratch
+
+# 密钥文件：绝不进入镜像，模型 Key 由运行时环境变量注入
+.env
+.env.*
+secret.txt
+
+# Python 运行产物与虚拟环境
+.venv
+**/__pycache__
+*.pyc
+.mypy_cache
+.pytest_cache
+
+# 前端源码与依赖（镜像使用 web/ 下的构建产物，不需要 front/）
+front
+
+# 测试、脚本与打包配置（镜像只需要运行时包）
+tests
+scripts
+build
+dist
+
+# 运行时产物
+output
+logs
+data
+reports
+web/node_modules
+
+# 本地数据：RAG 索引与模型权重可在运行时挂载，不进入镜像
+var/case-index
+var/models
+var/*.sqlite3*
+var/e2e-memory
+
+# 其他本地文件
+*.zip
+*.tar.gz
+*.tar.xz

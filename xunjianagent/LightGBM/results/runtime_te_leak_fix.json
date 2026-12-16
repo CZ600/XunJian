@@ -1,0 +1,980 @@
+{
+  "summary": {
+    "n": 120,
+    "te_equals_label_rate": 1.0,
+    "fy_te_equals_label_rate": 1.0,
+    "auc_current": 1.0,
+    "auc_fixed": 0.8183,
+    "mean_abs_prob_diff": 0.0804,
+    "flip_rate": 0.09166666666666666,
+    "n_flip": 11,
+    "annual_threshold": 0.2393,
+    "elapsed_sec": 165.7,
+    "mean_prob_current_label=1": 0.4289,
+    "mean_prob_fixed_label=1": 0.3731,
+    "mean_prob_current_label=0": 0.0093,
+    "mean_prob_fixed_label=0": 0.1141
+  },
+  "records": [
+    {
+      "label": 1,
+      "fy": 2022,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.597968,
+      "prob_fixed": 0.594823
+    },
+    {
+      "label": 1,
+      "fy": 2022,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.539707,
+      "prob_fixed": 0.481166
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.147111,
+      "prob_fixed": 0.120121
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.730589,
+      "prob_fixed": 0.612231
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.120423,
+      "prob_fixed": 0.109831
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.486876,
+      "prob_fixed": 0.472117
+    },
+    {
+      "label": 1,
+      "fy": 2023,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.431517,
+      "prob_fixed": 0.264079
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.572257,
+      "prob_fixed": 0.474078
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.634756,
+      "prob_fixed": 0.433581
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.445189,
+      "prob_fixed": 0.343206
+    },
+    {
+      "label": 1,
+      "fy": 2022,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.587389,
+      "prob_fixed": 0.455301
+    },
+    {
+      "label": 1,
+      "fy": 2022,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.124766,
+      "prob_fixed": 0.076786
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.388675,
+      "prob_fixed": 0.315196
+    },
+    {
+      "label": 1,
+      "fy": 2023,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.571163,
+      "prob_fixed": 0.556788
+    },
+    {
+      "label": 1,
+      "fy": 2022,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.661503,
+      "prob_fixed": 0.658776
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.759189,
+      "prob_fixed": 0.754506
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.762898,
+      "prob_fixed": 0.697024
+    },
+    {
+      "label": 1,
+      "fy": 2023,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.524986,
+      "prob_fixed": 0.495422
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.593188,
+      "prob_fixed": 0.501322
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.590444,
+      "prob_fixed": 0.566679
+    },
+    {
+      "label": 1,
+      "fy": 2022,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.524536,
+      "prob_fixed": 0.392944
+    },
+    {
+      "label": 1,
+      "fy": 2022,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.070742,
+      "prob_fixed": 0.047678
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.055606,
+      "prob_fixed": 0.051916
+    },
+    {
+      "label": 1,
+      "fy": 2022,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.762806,
+      "prob_fixed": 0.751307
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.748016,
+      "prob_fixed": 0.750609
+    },
+    {
+      "label": 1,
+      "fy": 2022,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.082115,
+      "prob_fixed": 0.046538
+    },
+    {
+      "label": 1,
+      "fy": 2022,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.444237,
+      "prob_fixed": 0.341352
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.691494,
+      "prob_fixed": 0.689594
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.043741,
+      "prob_fixed": 0.042919
+    },
+    {
+      "label": 1,
+      "fy": 2023,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.253802,
+      "prob_fixed": 0.127208
+    },
+    {
+      "label": 1,
+      "fy": 2023,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.206654,
+      "prob_fixed": 0.183821
+    },
+    {
+      "label": 1,
+      "fy": 2022,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.246999,
+      "prob_fixed": 0.105877
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.621193,
+      "prob_fixed": 0.624435
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.109884,
+      "prob_fixed": 0.054461
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.051593,
+      "prob_fixed": 0.034459
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.666442,
+      "prob_fixed": 0.56303
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.080749,
+      "prob_fixed": 0.052069
+    },
+    {
+      "label": 1,
+      "fy": 2022,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.238249,
+      "prob_fixed": 0.136902
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.645026,
+      "prob_fixed": 0.587119
+    },
+    {
+      "label": 1,
+      "fy": 2023,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.653829,
+      "prob_fixed": 0.577478
+    },
+    {
+      "label": 1,
+      "fy": 2022,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.278436,
+      "prob_fixed": 0.146368
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.602182,
+      "prob_fixed": 0.580361
+    },
+    {
+      "label": 1,
+      "fy": 2022,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.47192,
+      "prob_fixed": 0.395237
+    },
+    {
+      "label": 1,
+      "fy": 2022,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.063314,
+      "prob_fixed": 0.063045
+    },
+    {
+      "label": 1,
+      "fy": 2023,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.691434,
+      "prob_fixed": 0.530735
+    },
+    {
+      "label": 1,
+      "fy": 2022,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.443355,
+      "prob_fixed": 0.279324
+    },
+    {
+      "label": 1,
+      "fy": 2022,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.471263,
+      "prob_fixed": 0.471263
+    },
+    {
+      "label": 1,
+      "fy": 2022,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.628167,
+      "prob_fixed": 0.537734
+    },
+    {
+      "label": 1,
+      "fy": 2023,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.697949,
+      "prob_fixed": 0.697949
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.083889,
+      "prob_fixed": 0.080795
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.780164,
+      "prob_fixed": 0.775768
+    },
+    {
+      "label": 1,
+      "fy": 2023,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.410786,
+      "prob_fixed": 0.398348
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.355653,
+      "prob_fixed": 0.218693
+    },
+    {
+      "label": 1,
+      "fy": 2022,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.23619,
+      "prob_fixed": 0.233841
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.426092,
+      "prob_fixed": 0.413076
+    },
+    {
+      "label": 1,
+      "fy": 2022,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.199405,
+      "prob_fixed": 0.109481
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.094027,
+      "prob_fixed": 0.090597
+    },
+    {
+      "label": 1,
+      "fy": 2023,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.659211,
+      "prob_fixed": 0.661814
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.069885,
+      "prob_fixed": 0.041956
+    },
+    {
+      "label": 1,
+      "fy": 2021,
+      "fy_te_current": 1.0,
+      "te_equals_label": 1,
+      "prob_current": 0.60306,
+      "prob_fixed": 0.516473
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.01239,
+      "prob_fixed": 0.23489
+    },
+    {
+      "label": 0,
+      "fy": 2023,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.007664,
+      "prob_fixed": 0.030516
+    },
+    {
+      "label": 0,
+      "fy": 2023,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.013776,
+      "prob_fixed": 0.314556
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.006479,
+      "prob_fixed": 0.068732
+    },
+    {
+      "label": 0,
+      "fy": 2023,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.009412,
+      "prob_fixed": 0.041055
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.009412,
+      "prob_fixed": 0.086127
+    },
+    {
+      "label": 0,
+      "fy": 2023,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.006565,
+      "prob_fixed": 0.025336
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.008041,
+      "prob_fixed": 0.193808
+    },
+    {
+      "label": 0,
+      "fy": 2023,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.00701,
+      "prob_fixed": 0.065431
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.006859,
+      "prob_fixed": 0.029609
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.013893,
+      "prob_fixed": 0.183725
+    },
+    {
+      "label": 0,
+      "fy": 2023,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.006562,
+      "prob_fixed": 0.033913
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.006128,
+      "prob_fixed": 0.060777
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.01766,
+      "prob_fixed": 0.50531
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.014804,
+      "prob_fixed": 0.081733
+    },
+    {
+      "label": 0,
+      "fy": 2021,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.005928,
+      "prob_fixed": 0.037932
+    },
+    {
+      "label": 0,
+      "fy": 2023,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.006207,
+      "prob_fixed": 0.037306
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.008453,
+      "prob_fixed": 0.155155
+    },
+    {
+      "label": 0,
+      "fy": 2023,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.007115,
+      "prob_fixed": 0.039373
+    },
+    {
+      "label": 0,
+      "fy": 2021,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.006378,
+      "prob_fixed": 0.094635
+    },
+    {
+      "label": 0,
+      "fy": 2023,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.008561,
+      "prob_fixed": 0.12917
+    },
+    {
+      "label": 0,
+      "fy": 2023,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.007717,
+      "prob_fixed": 0.060318
+    },
+    {
+      "label": 0,
+      "fy": 2021,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.006527,
+      "prob_fixed": 0.056215
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.006527,
+      "prob_fixed": 0.033016
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.006327,
+      "prob_fixed": 0.043096
+    },
+    {
+      "label": 0,
+      "fy": 2021,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.019762,
+      "prob_fixed": 0.090891
+    },
+    {
+      "label": 0,
+      "fy": 2021,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.006162,
+      "prob_fixed": 0.066804
+    },
+    {
+      "label": 0,
+      "fy": 2023,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.008729,
+      "prob_fixed": 0.152886
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.011763,
+      "prob_fixed": 0.339316
+    },
+    {
+      "label": 0,
+      "fy": 2023,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.00705,
+      "prob_fixed": 0.041233
+    },
+    {
+      "label": 0,
+      "fy": 2021,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.018729,
+      "prob_fixed": 0.164721
+    },
+    {
+      "label": 0,
+      "fy": 2023,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.00872,
+      "prob_fixed": 0.133719
+    },
+    {
+      "label": 0,
+      "fy": 2021,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.007303,
+      "prob_fixed": 0.055569
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.01816,
+      "prob_fixed": 0.236718
+    },
+    {
+      "label": 0,
+      "fy": 2023,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.007177,
+      "prob_fixed": 0.030728
+    },
+    {
+      "label": 0,
+      "fy": 2023,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.006895,
+      "prob_fixed": 0.01966
+    },
+    {
+      "label": 0,
+      "fy": 2023,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.008531,
+      "prob_fixed": 0.164685
+    },
+    {
+      "label": 0,
+      "fy": 2021,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.013694,
+      "prob_fixed": 0.102149
+    },
+    {
+      "label": 0,
+      "fy": 2021,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.00741,
+      "prob_fixed": 0.039771
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.007508,
+      "prob_fixed": 0.204275
+    },
+    {
+      "label": 0,
+      "fy": 2021,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.005862,
+      "prob_fixed": 0.05821
+    },
+    {
+      "label": 0,
+      "fy": 2023,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.007784,
+      "prob_fixed": 0.044094
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.007496,
+      "prob_fixed": 0.134858
+    },
+    {
+      "label": 0,
+      "fy": 2021,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.013992,
+      "prob_fixed": 0.188385
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.01548,
+      "prob_fixed": 0.130391
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.007104,
+      "prob_fixed": 0.246166
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.008198,
+      "prob_fixed": 0.283374
+    },
+    {
+      "label": 0,
+      "fy": 2023,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.006377,
+      "prob_fixed": 0.076956
+    },
+    {
+      "label": 0,
+      "fy": 2021,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.00593,
+      "prob_fixed": 0.018609
+    },
+    {
+      "label": 0,
+      "fy": 2021,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.008539,
+      "prob_fixed": 0.073875
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.011802,
+      "prob_fixed": 0.240478
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.009823,
+      "prob_fixed": 0.068852
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.006791,
+      "prob_fixed": 0.030981
+    },
+    {
+      "label": 0,
+      "fy": 2023,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.013184,
+      "prob_fixed": 0.127337
+    },
+    {
+      "label": 0,
+      "fy": 2021,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.006502,
+      "prob_fixed": 0.027521
+    },
+    {
+      "label": 0,
+      "fy": 2021,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.006689,
+      "prob_fixed": 0.025271
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.007118,
+      "prob_fixed": 0.040011
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.020335,
+      "prob_fixed": 0.385302
+    },
+    {
+      "label": 0,
+      "fy": 2021,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.00701,
+      "prob_fixed": 0.063672
+    },
+    {
+      "label": 0,
+      "fy": 2022,
+      "fy_te_current": 0.0,
+      "te_equals_label": 1,
+      "prob_current": 0.007133,
+      "prob_fixed": 0.095377
+    }
+  ]
+}

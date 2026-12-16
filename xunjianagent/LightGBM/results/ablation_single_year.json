@@ -1,0 +1,183 @@
+{
+  "protocol": "单年份 × 官方公司划分 (同年截面)",
+  "data": "train_samples_v6_clean.csv",
+  "elapsed_sec": 16.2,
+  "results": [
+    {
+      "year": 2021,
+      "n_train": 3239,
+      "n_train_pos": 353,
+      "n_val": 477,
+      "n_test": 960,
+      "n_test_pos": 111,
+      "unmatched_official_split": 0,
+      "thresholds": {
+        "global": 0.18,
+        "annual": 0.18,
+        "q1": 0.2124
+      },
+      "eval": {
+        "auc": 0.7484,
+        "ap": 0.3841,
+        "f1_opt": 0.4304,
+        "top10_cov": 37.8378,
+        "n": 960,
+        "pos": 111,
+        "f1": 0.3616
+      },
+      "focus": {
+        "fy_te": {
+          "rank": 82,
+          "gain": 0.0
+        },
+        "hist_type_annual": {
+          "rank": 3,
+          "gain": 0.7562
+        },
+        "hist_recency_weighted": {
+          "rank": 4,
+          "gain": 0.6994
+        }
+      },
+      "top5": [
+        "hist_type_attention",
+        "report_type_te",
+        "hist_type_annual",
+        "hist_recency_weighted",
+        "industry_te"
+      ]
+    },
+    {
+      "year": 2022,
+      "n_train": 4579,
+      "n_train_pos": 546,
+      "n_val": 664,
+      "n_test": 1362,
+      "n_test_pos": 180,
+      "unmatched_official_split": 0,
+      "thresholds": {
+        "global": 0.2371,
+        "annual": 0.1699,
+        "q1": 0.2466
+      },
+      "eval": {
+        "auc": 0.8188,
+        "ap": 0.5148,
+        "f1_opt": 0.5215,
+        "top10_cov": 43.8889,
+        "n": 1362,
+        "pos": 180,
+        "f1": 0.5123
+      },
+      "focus": {
+        "fy_te": {
+          "rank": 81,
+          "gain": 0.0
+        },
+        "hist_type_annual": {
+          "rank": 2,
+          "gain": 0.8449
+        },
+        "hist_recency_weighted": {
+          "rank": 6,
+          "gain": 0.3792
+        }
+      },
+      "top5": [
+        "hist_inquiry_count",
+        "hist_type_annual",
+        "report_type_te",
+        "industry_te",
+        "hist_cnt_bucket_te"
+      ]
+    },
+    {
+      "year": 2023,
+      "n_train": 4804,
+      "n_train_pos": 472,
+      "n_val": 681,
+      "n_test": 1390,
+      "n_test_pos": 141,
+      "unmatched_official_split": 0,
+      "thresholds": {
+        "global": 0.1411,
+        "annual": 0.1619,
+        "q1": 0.2119
+      },
+      "eval": {
+        "auc": 0.783,
+        "ap": 0.4768,
+        "f1_opt": 0.5263,
+        "top10_cov": 51.0638,
+        "n": 1390,
+        "pos": 141,
+        "f1": 0.5034
+      },
+      "focus": {
+        "fy_te": {
+          "rank": 88,
+          "gain": 0.0
+        },
+        "hist_type_annual": {
+          "rank": 5,
+          "gain": 0.3007
+        },
+        "hist_recency_weighted": {
+          "rank": 10,
+          "gain": 0.0935
+        }
+      },
+      "top5": [
+        "hist_inquiry_count",
+        "report_type_te",
+        "industry_te",
+        "ak_operating_profit",
+        "hist_type_annual"
+      ]
+    },
+    {
+      "year": 2024,
+      "n_train": 3636,
+      "n_train_pos": 301,
+      "n_val": 518,
+      "n_test": 1050,
+      "n_test_pos": 84,
+      "unmatched_official_split": 0,
+      "thresholds": {
+        "global": 0.0978,
+        "annual": 0.1108,
+        "q1": 0.1449
+      },
+      "eval": {
+        "auc": 0.8906,
+        "ap": 0.6239,
+        "f1_opt": 0.6,
+        "top10_cov": 57.1429,
+        "n": 1050,
+        "pos": 84,
+        "f1": 0.4777
+      },
+      "focus": {
+        "fy_te": {
+          "rank": 84,
+          "gain": 0.0
+        },
+        "hist_type_annual": {
+          "rank": 8,
+          "gain": 0.2336
+        },
+        "hist_recency_weighted": {
+          "rank": 6,
+          "gain": 0.3704
+        }
+      },
+      "top5": [
+        "industry_te",
+        "report_type_te",
+        "days_bucket_te",
+        "roa",
+        "ak_operating_profit"
+      ]
+    }
+  ]
+}

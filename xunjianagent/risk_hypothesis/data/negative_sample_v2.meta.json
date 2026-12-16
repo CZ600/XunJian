@@ -1,0 +1,458 @@
+{
+  "generated_at": "2026-08-23T20:22:00",
+  "seed": 20260823,
+  "caliber": "干净负例 = 样本表全区间 label 恒 0 且不在案例库；label 为公司×报告期行级标签，行级 label=0 公司中 83% 在案例库，不可直接作负例",
+  "sources": {
+    "samples": {
+      "path": "xunjianagent\\LightGBM\\data\\train_samples_v5.csv",
+      "n_rows": 33722,
+      "n_companies": 1878
+    },
+    "case_db": {
+      "path": "results.sqlite3",
+      "n_inquired_companies": 1566
+    }
+  },
+  "pool_stats": {
+    "rowwise_label0_companies": 977,
+    "contaminated_in_library": 647,
+    "clean_total": 330,
+    "clean_by_split": {
+      "Test": 64,
+      "Train": 233,
+      "Validation": 33
+    },
+    "excluded_splits": [
+      "Test"
+    ],
+    "final_pool": 266,
+    "companies_spanning_splits": 0
+  },
+  "sampling": {
+    "stratification": "按正例公司（label=1）行业分布配额，抽样端对冲行业混杂",
+    "positive_industry_base": 901,
+    "target_selected": 150,
+    "target_reserve": 30,
+    "actual_selected": 150,
+    "actual_reserve": 30,
+    "quota_detail": [
+      {
+        "industry": "工业机械",
+        "pos_share": 0.1332,
+        "pool": 44,
+        "selected": 21,
+        "reserve": 4
+      },
+      {
+        "industry": "基础化工",
+        "pos_share": 0.0366,
+        "pool": 10,
+        "selected": 7,
+        "reserve": 2
+      },
+      {
+        "industry": "电气部件与设备",
+        "pos_share": 0.0355,
+        "pool": 14,
+        "selected": 7,
+        "reserve": 2
+      },
+      {
+        "industry": "电子元件",
+        "pos_share": 0.0333,
+        "pool": 14,
+        "selected": 6,
+        "reserve": 1
+      },
+      {
+        "industry": "建筑与工程",
+        "pos_share": 0.0322,
+        "pool": 4,
+        "selected": 4,
+        "reserve": 0
+      },
+      {
+        "industry": "食品加工与肉类",
+        "pos_share": 0.0322,
+        "pool": 2,
+        "selected": 2,
+        "reserve": 0
+      },
+      {
+        "industry": "金属非金属",
+        "pos_share": 0.03,
+        "pool": 9,
+        "selected": 6,
+        "reserve": 1
+      },
+      {
+        "industry": "服装、服饰与奢侈品",
+        "pos_share": 0.0255,
+        "pool": 1,
+        "selected": 1,
+        "reserve": 0
+      },
+      {
+        "industry": "中药",
+        "pos_share": 0.0222,
+        "pool": 2,
+        "selected": 2,
+        "reserve": 0
+      },
+      {
+        "industry": "机动车零配件与设备",
+        "pos_share": 0.0211,
+        "pool": 13,
+        "selected": 4,
+        "reserve": 1
+      },
+      {
+        "industry": "西药",
+        "pos_share": 0.02,
+        "pool": 9,
+        "selected": 4,
+        "reserve": 1
+      },
+      {
+        "industry": "互联网软件与服务",
+        "pos_share": 0.0189,
+        "pool": 3,
+        "selected": 3,
+        "reserve": 0
+      },
+      {
+        "industry": "特种化工",
+        "pos_share": 0.0189,
+        "pool": 5,
+        "selected": 4,
+        "reserve": 1
+      },
+      {
+        "industry": "信息科技咨询与其它服务",
+        "pos_share": 0.0189,
+        "pool": 2,
+        "selected": 2,
+        "reserve": 0
+      },
+      {
+        "industry": "通信设备",
+        "pos_share": 0.0178,
+        "pool": 4,
+        "selected": 4,
+        "reserve": 0
+      },
+      {
+        "industry": "半导体产品",
+        "pos_share": 0.0166,
+        "pool": 10,
+        "selected": 4,
+        "reserve": 1
+      },
+      {
+        "industry": "环境与设施服务",
+        "pos_share": 0.0166,
+        "pool": 6,
+        "selected": 4,
+        "reserve": 1
+      },
+      {
+        "industry": "航天航空与国防",
+        "pos_share": 0.0144,
+        "pool": 8,
+        "selected": 3,
+        "reserve": 1
+      },
+      {
+        "industry": "生物科技",
+        "pos_share": 0.0133,
+        "pool": 4,
+        "selected": 3,
+        "reserve": 1
+      },
+      {
+        "industry": "应用软件",
+        "pos_share": 0.0122,
+        "pool": 4,
+        "selected": 3,
+        "reserve": 1
+      },
+      {
+        "industry": "化肥与农用化工",
+        "pos_share": 0.0122,
+        "pool": 3,
+        "selected": 3,
+        "reserve": 0
+      },
+      {
+        "industry": "建筑产品",
+        "pos_share": 0.0122,
+        "pool": 2,
+        "selected": 2,
+        "reserve": 0
+      },
+      {
+        "industry": "酒店、度假村与豪华游轮",
+        "pos_share": 0.0111,
+        "pool": 2,
+        "selected": 2,
+        "reserve": 0
+      },
+      {
+        "industry": "保健护理设施",
+        "pos_share": 0.01,
+        "pool": 1,
+        "selected": 1,
+        "reserve": 0
+      },
+      {
+        "industry": "电子设备和仪器",
+        "pos_share": 0.01,
+        "pool": 23,
+        "selected": 3,
+        "reserve": 1
+      },
+      {
+        "industry": "广告",
+        "pos_share": 0.0089,
+        "pool": 1,
+        "selected": 1,
+        "reserve": 0
+      },
+      {
+        "industry": "建材",
+        "pos_share": 0.0078,
+        "pool": 3,
+        "selected": 2,
+        "reserve": 1
+      },
+      {
+        "industry": "新能源发电业者",
+        "pos_share": 0.0078,
+        "pool": 1,
+        "selected": 1,
+        "reserve": 0
+      },
+      {
+        "industry": "电力",
+        "pos_share": 0.0078,
+        "pool": 1,
+        "selected": 1,
+        "reserve": 0
+      },
+      {
+        "industry": "保健护理产品经销商",
+        "pos_share": 0.0078,
+        "pool": 1,
+        "selected": 1,
+        "reserve": 0
+      },
+      {
+        "industry": "煤炭与消费用燃料",
+        "pos_share": 0.0067,
+        "pool": 1,
+        "selected": 1,
+        "reserve": 0
+      },
+      {
+        "industry": "农产品",
+        "pos_share": 0.0067,
+        "pool": 3,
+        "selected": 2,
+        "reserve": 1
+      },
+      {
+        "industry": "医疗保健设备",
+        "pos_share": 0.0055,
+        "pool": 6,
+        "selected": 2,
+        "reserve": 1
+      },
+      {
+        "industry": "建筑机械与重型卡车",
+        "pos_share": 0.0055,
+        "pool": 3,
+        "selected": 2,
+        "reserve": 1
+      },
+      {
+        "industry": "纸包装",
+        "pos_share": 0.0055,
+        "pool": 1,
+        "selected": 1,
+        "reserve": 0
+      },
+      {
+        "industry": "石油天然气设备与服务",
+        "pos_share": 0.0055,
+        "pool": 1,
+        "selected": 1,
+        "reserve": 0
+      },
+      {
+        "industry": "化纤",
+        "pos_share": 0.0044,
+        "pool": 6,
+        "selected": 2,
+        "reserve": 1
+      },
+      {
+        "industry": "白酒与葡萄酒",
+        "pos_share": 0.0044,
+        "pool": 2,
+        "selected": 2,
+        "reserve": 0
+      },
+      {
+        "industry": "半导体设备",
+        "pos_share": 0.0044,
+        "pool": 2,
+        "selected": 2,
+        "reserve": 0
+      },
+      {
+        "industry": "金属与玻璃容器",
+        "pos_share": 0.0044,
+        "pool": 1,
+        "selected": 1,
+        "reserve": 0
+      },
+      {
+        "industry": "医疗保健用品",
+        "pos_share": 0.0033,
+        "pool": 4,
+        "selected": 2,
+        "reserve": 1
+      },
+      {
+        "industry": "鞋类",
+        "pos_share": 0.0033,
+        "pool": 1,
+        "selected": 1,
+        "reserve": 0
+      },
+      {
+        "industry": "纸制品",
+        "pos_share": 0.0033,
+        "pool": 1,
+        "selected": 1,
+        "reserve": 0
+      },
+      {
+        "industry": "投资银行业与经纪业",
+        "pos_share": 0.0022,
+        "pool": 2,
+        "selected": 2,
+        "reserve": 0
+      },
+      {
+        "industry": "家庭装饰品",
+        "pos_share": 0.0022,
+        "pool": 1,
+        "selected": 1,
+        "reserve": 0
+      },
+      {
+        "industry": "轮胎与橡胶",
+        "pos_share": 0.0022,
+        "pool": 2,
+        "selected": 2,
+        "reserve": 0
+      },
+      {
+        "industry": "汽车零售",
+        "pos_share": 0.0022,
+        "pool": 1,
+        "selected": 1,
+        "reserve": 0
+      },
+      {
+        "industry": "水务",
+        "pos_share": 0.0022,
+        "pool": 1,
+        "selected": 1,
+        "reserve": 0
+      },
+      {
+        "industry": "电子制造服务",
+        "pos_share": 0.0011,
+        "pool": 1,
+        "selected": 1,
+        "reserve": 0
+      },
+      {
+        "industry": "海港与服务",
+        "pos_share": 0.0011,
+        "pool": 2,
+        "selected": 2,
+        "reserve": 0
+      },
+      {
+        "industry": "个人用品",
+        "pos_share": 0.0011,
+        "pool": 2,
+        "selected": 1,
+        "reserve": 1
+      },
+      {
+        "industry": "办公服务与用品",
+        "pos_share": 0.0011,
+        "pool": 1,
+        "selected": 1,
+        "reserve": 0
+      },
+      {
+        "industry": "调查和咨询服务",
+        "pos_share": 0.0011,
+        "pool": 5,
+        "selected": 1,
+        "reserve": 1
+      },
+      {
+        "industry": "生命科学工具和服务",
+        "pos_share": 0.0011,
+        "pool": 1,
+        "selected": 1,
+        "reserve": 0
+      },
+      {
+        "industry": "区域性银行",
+        "pos_share": 0.0,
+        "pool": 3,
+        "selected": 1,
+        "reserve": 1
+      },
+      {
+        "industry": "系统软件",
+        "pos_share": 0.0,
+        "pool": 2,
+        "selected": 1,
+        "reserve": 1
+      },
+      {
+        "industry": "多元化银行",
+        "pos_share": 0.0,
+        "pool": 2,
+        "selected": 1,
+        "reserve": 1
+      },
+      {
+        "industry": "综合性石油天然气",
+        "pos_share": 0.0,
+        "pool": 1,
+        "selected": 1,
+        "reserve": 0
+      },
+      {
+        "industry": "多元化保险",
+        "pos_share": 0.0,
+        "pool": 1,
+        "selected": 1,
+        "reserve": 0
+      }
+    ]
+  },
+  "checks": {
+    "intersection_with_case_library": 0,
+    "contains_excluded_split": false
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-08-17T17:35:32",
+  "source_file": "",
+  "source_fingerprint": {
+    "n_documents": 4785,
+    "n_companies": 1566,
+    "max_updated_at": "2026-08-16T01:04:47.972851+00:00",
+    "n_results": 29497
+  },
+  "output_rows": 66,
+  "tags": 54,
+  "categories": 12,
+  "shrink_k": 40,
+  "smoothing": "jeffreys (n+0.5)/(N+1)",
+  "weight_scale": "beta_raw = log(P(TAG|问询公司)/P(TAG|未问询公司))；beta 采用分类锚与 K=40 收缩",
+  "caliber": "公司级双臂口径；batch fy 为披露年，标签匹配 train_samples_v6_clean 中 fy-1 的年报记录",
+  "fusion": {
+    "model_weight": 1.0,
+    "risk_weight": 0.1,
+    "intercept": 0.0,
+    "annual_threshold": 0.4164
+  }
+}

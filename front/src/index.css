@@ -1,0 +1,614 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+@source '../node_modules/streamdown/dist/*.js';
+@source '../node_modules/@streamdown/*/dist/*.js';
+
+@plugin '@tailwindcss/typography';
+
+html,
+body,
+#root {
+	height: 100%;
+	width: 100%;
+}
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+	/*
+	 * 「浅色简约」设计系统令牌（视觉语言参考 deepseek-harness）
+	 * 纯白内容面 + 浅灰侧栏 + 品牌蓝点睛；层次靠背景色与柔和阴影区分，
+	 * 边框只做低透明度发丝线；语义色全站唯一，且必须叠加图标或文字。
+	 */
+
+	/* —— 中性 / 品牌 —— */
+	--ink-900: #0f1115; /* 主文字、主按钮实底（近黑墨色） */
+	--ink-700: #61666b; /* 次级文字 */
+	--ink-500: #81858c; /* 三级文字 / 说明（保持 AA 对比，勿再浅于此） */
+	--paper-0: #ffffff; /* 内容区页面底：纯白 */
+	--paper-1: #f5f6f7; /* 卡片内分区底 / 列表悬停实底（浅灰） */
+	--panel-0: #f9fafb; /* 侧栏底：比内容区深一档，与白形成层次 */
+	--line-1: rgba(0, 0, 0, 0.08); /* 发丝线：分隔与描边（低透明度黑，尽量少用） */
+	--brand-600: #4176e6; /* 品牌蓝：Logo、激活态、链接、证据定位、主 CTA */
+	--brand-450: #679efe; /* 品牌蓝 hover：亮一档 */
+
+	/* —— 语义色（判定 / 风险 / 证据）—— */
+	--verdict-pass: #15803d; /* 绿：SUPPORT 证据、已收敛、运行成功 */
+	--verdict-warn: #b45309; /* 琥珀：可重试、需关注 */
+	--verdict-risk: #dc2626; /* 红：风险点高亮、中断、告警 */
+	--evidence-link: var(--brand-600); /* 证据跳转、原文定位：与品牌蓝一致 */
+
+	/* —— 兼容别名（旧令牌名映射到新值，过渡期避免 TSX 大面积报错）—— */
+	--ink: var(--ink-900);
+	--slate: var(--ink-500);
+	--canvas-cream: var(--paper-0);
+	--lifted-cream: var(--paper-1);
+	--seal-600: var(--brand-600); /* 旧「印泥朱」令牌并入品牌蓝 */
+	--signal-orange: var(--brand-600);
+	--light-signal-orange: var(--brand-600);
+	--dust-taupe: #c8c6c1;
+
+	/* —— 衍生语义别名 —— */
+	--text: var(--ink-700);
+	--text-h: var(--ink-900);
+	--bg: var(--paper-0);
+	--border: var(--line-1);
+	--code-bg: var(--paper-1);
+	--accent: var(--paper-1);
+	--accent-bg: rgba(65, 118, 230, 0.1);
+	--accent-border: rgba(65, 118, 230, 0.34);
+	--social-bg: rgba(255, 255, 255, 0.5);
+	--shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.05);
+
+	/* —— 字体角色令牌（系统字体栈，免 Web 字体加载）—— */
+	--font-display: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+		'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif;
+	--font-sans: var(--font-display);
+	--font-mono: 'SF Mono', 'JetBrains Mono', 'Fira Code', Consolas,
+		'Liberation Mono', Menlo, Courier, monospace;
+	--font-quote: 'Noto Serif SC', 'Songti SC', 'SimSun', Georgia,
+		'Times New Roman', serif;
+	/* 向后兼容（部分代码引用旧名） */
+	--sans: var(--font-sans);
+	--heading: var(--font-display);
+	--mono: var(--font-mono);
+
+	letter-spacing: 0.16px;
+	color-scheme: light;
+	color: var(--text);
+	background: var(--bg);
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+
+	@media (max-width: 1024px) {
+		font-size: 16px;
+	}
+
+	/* —— shadcn 令牌映射到新色系 —— */
+	--background: var(--paper-0);
+	--foreground: var(--ink-900);
+	--card: #ffffff;
+	--card-foreground: var(--ink-900);
+	--popover: #ffffff;
+	--popover-foreground: var(--ink-900);
+	--primary: var(--ink-900);
+	--primary-foreground: #ffffff;
+	--secondary: var(--paper-1);
+	--secondary-foreground: var(--ink-900);
+	--muted: var(--paper-1);
+	--muted-foreground: var(--ink-500);
+	--accent-foreground: var(--ink-900);
+	--destructive: var(--verdict-risk);
+	--input: var(--line-1);
+	--ring: var(--brand-600);
+	--chart-1: var(--brand-600);
+	--chart-2: var(--verdict-pass);
+	--chart-3: var(--evidence-link);
+	--chart-4: var(--verdict-warn);
+	--chart-5: var(--ink-500);
+	--radius: 0.75rem;
+
+	--sidebar: var(--panel-0);
+	--sidebar-foreground: var(--ink-900);
+	--sidebar-primary: var(--brand-600);
+	--sidebar-primary-foreground: #ffffff;
+	--sidebar-accent: var(--paper-1);
+	--sidebar-accent-foreground: var(--ink-900);
+	--sidebar-border: var(--line-1);
+	--sidebar-ring: var(--brand-600);
+}
+
+@theme inline {
+	/* 字体角色 → Tailwind 工具类 */
+	--font-heading: var(--font-display);
+	--font-sans: var(--font-sans);
+	--font-mono: var(--font-mono);
+	--font-quote: var(--font-quote);
+
+	/* 柔和阴影（层次靠阴影而非边框，透明度极低） */
+	--shadow-card: 0 2px 4px 0 rgba(0, 0, 0, 0.05);
+	--shadow-lift: 0 4px 12px 0 rgba(0, 0, 0, 0.02), 0 2px 8px 0 rgba(0, 0, 0, 0.04);
+	--shadow-float: 0 0 1px 0 rgba(0, 0, 0, 0.2), 0 0 4px 0 rgba(0, 0, 0, 0.02),
+		0 12px 32px 0 rgba(0, 0, 0, 0.08);
+
+	/* —— 语义色工具类（bg-verdict-pass / text-brand / border-line-1 等）—— */
+	--color-ink-900: var(--ink-900);
+	--color-ink-700: var(--ink-700);
+	--color-ink-500: var(--ink-500);
+	--color-paper-0: var(--paper-0);
+	--color-paper-1: var(--paper-1);
+	--color-panel-0: var(--panel-0);
+	--color-line-1: var(--line-1);
+	--color-brand: var(--brand-600);
+	--color-brand-450: var(--brand-450);
+	--color-seal: var(--seal-600);
+	--color-verdict-pass: var(--verdict-pass);
+	--color-verdict-warn: var(--verdict-warn);
+	--color-verdict-risk: var(--verdict-risk);
+	--color-evidence-link: var(--evidence-link);
+
+	/* shadcn 标准色桥接 */
+	--color-sidebar-ring: var(--sidebar-ring);
+	--color-sidebar-border: var(--sidebar-border);
+	--color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+	--color-sidebar-accent: var(--sidebar-accent);
+	--color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+	--color-sidebar-primary: var(--sidebar-primary);
+	--color-sidebar-foreground: var(--sidebar-foreground);
+	--color-sidebar: var(--sidebar);
+	--color-chart-5: var(--chart-5);
+	--color-chart-4: var(--chart-4);
+	--color-chart-3: var(--chart-3);
+	--color-chart-2: var(--chart-2);
+	--color-chart-1: var(--chart-1);
+	--color-ring: var(--ring);
+	--color-input: var(--input);
+	--color-border: var(--border);
+	--color-destructive: var(--destructive);
+	--color-accent-foreground: var(--accent-foreground);
+	--color-accent: var(--accent);
+	--color-muted-foreground: var(--muted-foreground);
+	--color-muted: var(--muted);
+	--color-secondary-foreground: var(--secondary-foreground);
+	--color-secondary: var(--secondary);
+	--color-primary-foreground: var(--primary-foreground);
+	--color-primary: var(--primary);
+	--color-popover-foreground: var(--popover-foreground);
+	--color-popover: var(--popover);
+	--color-card-foreground: var(--card-foreground);
+	--color-card: var(--card);
+	--color-foreground: var(--foreground);
+	--color-background: var(--background);
+	--radius-sm: calc(var(--radius) * 0.6);
+	--radius-md: calc(var(--radius) * 0.8);
+	--radius-lg: var(--radius);
+	--radius-xl: calc(var(--radius) * 1.4);
+	--radius-2xl: calc(var(--radius) * 1.8);
+	--radius-3xl: calc(var(--radius) * 2.2);
+	--radius-4xl: calc(var(--radius) * 2.6);
+}
+
+.dark {
+	--background: oklch(0.145 0 0);
+	--foreground: oklch(0.985 0 0);
+	--card: oklch(0.205 0 0);
+	--card-foreground: oklch(0.985 0 0);
+	--popover: oklch(0.205 0 0);
+	--popover-foreground: oklch(0.985 0 0);
+	--primary: oklch(0.922 0 0);
+	--primary-foreground: oklch(0.205 0 0);
+	--secondary: oklch(0.269 0 0);
+	--secondary-foreground: oklch(0.985 0 0);
+	--muted: oklch(0.269 0 0);
+	--muted-foreground: oklch(0.708 0 0);
+	--accent: oklch(0.269 0 0);
+	--accent-foreground: oklch(0.985 0 0);
+	--destructive: oklch(0.704 0.191 22.216);
+	--border: oklch(1 0 0 / 10%);
+	--input: oklch(1 0 0 / 15%);
+	--ring: oklch(0.556 0 0);
+	--chart-1: oklch(0.87 0 0);
+	--chart-2: oklch(0.556 0 0);
+	--chart-3: oklch(0.439 0 0);
+	--chart-4: oklch(0.371 0 0);
+	--chart-5: oklch(0.269 0 0);
+	--sidebar: oklch(0.205 0 0);
+	--sidebar-foreground: oklch(0.985 0 0);
+	--sidebar-primary: oklch(0.488 0.243 264.376);
+	--sidebar-primary-foreground: oklch(0.985 0 0);
+	--sidebar-accent: oklch(0.269 0 0);
+	--sidebar-accent-foreground: oklch(0.985 0 0);
+	--sidebar-border: oklch(1 0 0 / 10%);
+	--sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+	* {
+		@apply border-border outline-ring/50;
+		/* 细滚动条：轨道透明、滑块浅灰，与浅色简约风一致 */
+		scrollbar-width: thin;
+		scrollbar-color: rgba(0, 0, 0, 0.18) transparent;
+	}
+	body {
+		@apply bg-background text-foreground;
+		font-family: var(--font-sans);
+		font-weight: 400;
+		line-height: 1.7;
+		letter-spacing: normal;
+	}
+	/* 标题统一加粗并收紧字距，拉开与正文的层级 */
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		font-family: var(--font-display);
+		font-weight: 700;
+		letter-spacing: -0.02em;
+	}
+	html {
+		@apply font-sans;
+	}
+	/* 数字语言：等宽 + 表格数字对齐 */
+	.font-mono,
+	code,
+	kbd,
+	samp,
+	pre {
+		font-variant-numeric: tabular-nums;
+	}
+}
+
+@layer components {
+	.mc-page {
+		width: 100%;
+		max-width: 100%;
+		flex: 1 1 auto;
+		min-height: 100%;
+		min-width: 0;
+		overflow-y: scroll;
+		scrollbar-gutter: stable;
+		background: var(--paper-0);
+		color: var(--ink-900);
+	}
+
+	.mc-eyebrow {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.5rem;
+		font-size: 0.75rem;
+		font-weight: 700;
+		letter-spacing: 0.14em;
+		text-transform: uppercase;
+		color: var(--ink-500);
+	}
+
+	/* eyebrow 前的圆点用品牌蓝 */
+	.mc-eyebrow::before {
+		width: 0.45rem;
+		height: 0.45rem;
+		border-radius: 999px;
+		background: var(--brand-600);
+		content: '';
+	}
+
+	.mc-pill {
+		border-radius: 8px;
+	}
+
+	/* 卡片基座：白底 + 极淡阴影，无边框（层次靠阴影而非描边） */
+	.mc-stadium {
+		border-radius: 16px;
+		background: #ffffff;
+		box-shadow: var(--shadow-card);
+	}
+
+	/* 轨道线 / 装饰弧：品牌蓝 */
+	.mc-orbit-line {
+		background: var(--brand-600);
+		opacity: 0.72;
+	}
+
+	/* 工作流当前节点的旋转光束：品牌蓝 */
+	.mc-progress-beam {
+		position: absolute;
+		inset: -4px;
+		border-radius: 12px;
+		padding: 2px;
+		background: conic-gradient(
+			from 0deg,
+			transparent 0deg 250deg,
+			var(--brand-600) 285deg,
+			#2f57b8 320deg,
+			transparent 345deg 360deg
+		);
+		animation: mc-progress-beam-spin 1.15s linear infinite;
+		-webkit-mask:
+			linear-gradient(#000 0 0) content-box,
+			linear-gradient(#000 0 0);
+		-webkit-mask-composite: xor;
+		mask-composite: exclude;
+		pointer-events: none;
+	}
+
+	@keyframes mc-progress-beam-spin {
+		to {
+			transform: rotate(360deg);
+		}
+	}
+
+	.mc-input {
+		border: 1px solid rgba(0, 0, 0, 0.1);
+		border-radius: 8px;
+		background: #ffffff;
+		color: var(--ink-900);
+	}
+
+	.mc-input:focus-visible {
+		border-color: var(--brand-600);
+		box-shadow: 0 0 0 3px rgba(65, 118, 230, 0.14);
+	}
+
+	/* 内嵌分区：浅灰底无边框，替代旧描边面板 */
+	.mc-panel {
+		border-radius: 12px;
+		background: var(--paper-1);
+	}
+
+	/* 数据 chip：等宽数字 + 分区底，形成「数据语言」 */
+	.mc-metric-chip {
+		display: inline-flex;
+		align-items: center;
+		font-family: var(--font-mono);
+		font-variant-numeric: tabular-nums;
+		font-weight: 500;
+		background: var(--paper-1);
+		color: var(--ink-900);
+		border-radius: 8px;
+		padding: 0.05rem 0.4rem;
+	}
+
+	/* 原文摘录：衬线字体 + 淡底 + 品牌蓝左线，保留底稿批注质感 */
+	.mc-quote {
+		font-family: var(--font-quote);
+		background: var(--paper-1);
+		border-left: 3px solid var(--brand-600);
+	}
+
+	/* Legacy utility classes remain in feature-heavy screens; normalize them
+	   inside the desktop product canvas without changing their behavior. */
+	.mc-page .bg-slate-50,
+	.mc-page .bg-slate-100 {
+		background-color: var(--paper-1) !important;
+	}
+
+	.mc-page .bg-white {
+		background-color: #ffffff !important;
+	}
+
+	.mc-page .text-slate-950,
+	.mc-page .text-slate-900,
+	.mc-page .text-slate-800 {
+		color: var(--ink-900) !important;
+	}
+
+	.mc-page .text-slate-700,
+	.mc-page .text-slate-600 {
+		color: var(--ink-700) !important;
+	}
+
+	.mc-page .text-slate-500,
+	.mc-page .text-slate-400 {
+		color: var(--ink-500) !important;
+	}
+
+	.mc-page .border-slate-200,
+	.mc-page .border-slate-300,
+	.mc-page .border-slate-100 {
+		border-color: var(--line-1) !important;
+	}
+
+	/* 运行动态：新事件自顶部滑入展现。仅在新节点挂载时播放一次，
+	   已存在项因 React key 复用不会重挂载，因此不会重复播放。
+	   动画用 both 模式：延迟期间元素保持初始态（opacity:0），从而实现
+	   "逐条浮现"的视觉效果；组件通过内联 animation-delay 让同一批
+	   同时到达的多条事件错开播放，避免动画扎堆、节奏过快。 */
+	@keyframes mc-event-enter {
+		from {
+			opacity: 0;
+			transform: translateY(-6px);
+		}
+		to {
+			opacity: 1;
+			transform: translateY(0);
+		}
+	}
+
+	.mc-event-enter {
+		animation: mc-event-enter 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+	}
+
+	/* 运行动态：最新一条温和高亮，表示后台研判正在进行。
+	   用品牌蓝提示，保持克制不刺眼。 */
+	@keyframes mc-event-running {
+		0%,
+		100% {
+			border-color: rgba(65, 118, 230, 0.35);
+			background-color: rgba(65, 118, 230, 0.05);
+			box-shadow: 0 0 0 0 rgba(65, 118, 230, 0);
+		}
+		50% {
+			border-color: rgba(65, 118, 230, 0.6);
+			background-color: rgba(65, 118, 230, 0.08);
+			box-shadow: 0 0 0 4px rgba(65, 118, 230, 0.08);
+		}
+	}
+
+	.mc-event-running {
+		border: 1px solid rgba(65, 118, 230, 0.35);
+		border-radius: 8px;
+		background-color: rgba(65, 118, 230, 0.05);
+		animation: mc-event-running 2.4s ease-in-out infinite;
+	}
+
+	/* 运行追踪泳道：进行中的调用块温和脉动，表示调用尚未返回。 */
+	@keyframes mc-lane-running {
+		0%,
+		100% {
+			opacity: 0.55;
+		}
+		50% {
+			opacity: 1;
+		}
+	}
+
+	.mc-lane-running {
+		animation: mc-lane-running 1.6s ease-in-out infinite;
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.mc-event-enter,
+		.mc-event-running,
+		.mc-lane-running,
+		.mc-progress-beam {
+			animation: none;
+		}
+	}
+}
+
+/*
+ * 按钮组件类置于所有 @layer 之外：
+ * 非分层样式在级联中优先于任何 @layer（含 utilities），
+ * 因此能可靠覆盖 shadcn Button 变体自带的 bg-primary / border-input 等工具类。
+ * 若放进 @layer components 会被 utilities 覆盖（历史遗留问题）。
+ */
+
+/* 主 CTA：品牌蓝实心（.mc-seal-button 为旧名，样式保持兼容） */
+.mc-brand-button,
+.mc-seal-button {
+	border-radius: 10px;
+	background: var(--brand-600);
+	color: #ffffff;
+	font-weight: 600;
+	letter-spacing: -0.01em;
+}
+.mc-brand-button:hover,
+.mc-seal-button:hover {
+	background: var(--brand-450);
+}
+
+/* 次要 CTA：墨色实心（deepseek 的主按钮即墨色） */
+.mc-ink-button {
+	border-radius: 10px;
+	background: var(--ink-900);
+	color: #ffffff;
+	font-weight: 600;
+	letter-spacing: -0.02em;
+}
+.mc-ink-button:hover {
+	background: var(--ink-700);
+}
+
+/* 描边按钮：白底 + 发丝线边框，悬停浮浅灰 */
+.mc-outline-button {
+	border: 1px solid rgba(0, 0, 0, 0.14);
+	border-radius: 10px;
+	background: #ffffff;
+	color: var(--ink-900);
+	font-weight: 500;
+}
+.mc-outline-button:hover {
+	background: var(--paper-1);
+}
+
+.mc-create-task-form {
+	gap: 1.5rem;
+	border: 1px solid rgb(128 128 128 / 24%);
+	border-radius: 1.5rem;
+	background: #f7f7f7;
+	box-shadow: none;
+	padding-top: 1.5rem;
+	padding-bottom: 1.5rem;
+	color: #6b7280;
+}
+
+.mc-create-task-form [data-slot='card-title'] {
+	color: #6b7280;
+	font-weight: 600;
+}
+
+.mc-create-task-form label {
+	color: #596171;
+	font-weight: 500;
+}
+
+.mc-create-task-control {
+	border: 1px solid rgb(128 128 128 / 30%);
+	border-radius: 0.85rem;
+	background: #ffffff;
+	box-shadow: none;
+	color: var(--ink-900);
+	font-size: 1rem;
+}
+
+.mc-create-task-control:focus-visible {
+	border-color: rgb(89 97 113 / 60%);
+	box-shadow: 0 0 0 3px rgb(89 97 113 / 10%);
+	outline: none;
+}
+
+/* 新建研判任务：带凹槽外圈的圆形实体按键。 */
+.mc-create-task-button-well {
+	display: inline-flex;
+	width: 10rem;
+	height: 10rem;
+	align-items: center;
+	justify-content: center;
+	border-radius: 9999px;
+	background: #e0e0e0;
+	box-shadow: inset 0 0.25rem 0.35rem rgb(40 40 40 / 55%),
+		0 0.35rem 0.75rem rgb(18 18 18 / 14%);
+}
+
+.mc-create-task-button {
+	position: relative;
+	display: inline-flex;
+	width: 8rem;
+	height: 8rem;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	border: 0.15rem solid #ffffff;
+	border-radius: 9999px;
+	background: linear-gradient(180deg, #ffffff 0%, #ffffff 60%, #d6d6d6 100%);
+	box-shadow: 0 0.3rem 0.3rem rgb(18 18 18 / 35%);
+	color: #6b7280;
+	font-size: 1.25rem;
+	font-weight: 600;
+	line-height: 1.25;
+	cursor: pointer;
+	transition: transform 180ms ease, box-shadow 300ms ease, background 300ms ease,
+		color 180ms ease;
+}
+
+.mc-create-task-button:hover:not(:disabled) {
+	color: var(--ink-900);
+	transform: translateY(-1px);
+}
+
+.mc-create-task-button:active:not(:disabled),
+.mc-create-task-button:focus-visible {
+	background: linear-gradient(0deg, #ffffff 0%, #ffffff 60%, #d6d6d6 100%);
+	box-shadow: 0 0.18rem 0.2rem rgb(18 18 18 / 35%), 0 0.3rem 1.5rem rgb(2 220 89 / 78%);
+	outline: none;
+	transform: translateY(0.14rem);
+}
+
+.mc-create-task-button:disabled {
+	cursor: wait;
+	opacity: 0.6;
+}

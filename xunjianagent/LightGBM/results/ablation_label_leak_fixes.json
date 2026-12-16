@@ -1,0 +1,556 @@
+{
+  "censor_cut": "2024-11-01",
+  "n_all": 33722,
+  "n_censored": 8647,
+  "elapsed_sec": 41.8,
+  "results": [
+    {
+      "tag": "A_base",
+      "n_feat": 89,
+      "n_train": 23502,
+      "n_val": 3377,
+      "n_test": 6843,
+      "thresholds": {
+        "global": 0.1631,
+        "annual": 0.2939,
+        "q1": 0.3249
+      },
+      "eval": {
+        "test_full": {
+          "auc": 0.9022,
+          "ap": 0.5439,
+          "f1_opt": 0.5451,
+          "top10_cov": 61.1969,
+          "n": 6843,
+          "pos": 518,
+          "f1": 0.5285
+        },
+        "test_clean": {
+          "auc": 0.8657,
+          "ap": 0.544,
+          "f1_opt": 0.5451,
+          "top10_cov": 53.4749,
+          "n": 5109,
+          "pos": 518,
+          "f1": 0.5285
+        }
+      },
+      "focus": {
+        "fy_te": {
+          "rank": 2,
+          "gain": 0.7041,
+          "annual_rank": 2
+        },
+        "hist_type_annual": {
+          "rank": 4,
+          "gain": 0.3041,
+          "annual_rank": 3
+        },
+        "hist_recency_weighted": {
+          "rank": 1,
+          "gain": 1.0,
+          "annual_rank": 1
+        }
+      },
+      "top5": [
+        {
+          "feature": "hist_recency_weighted",
+          "gain": 1.0
+        },
+        {
+          "feature": "fy_te",
+          "gain": 0.7041
+        },
+        {
+          "feature": "report_type_te",
+          "gain": 0.4693
+        },
+        {
+          "feature": "hist_type_annual",
+          "gain": 0.3041
+        },
+        {
+          "feature": "ak_operating_profit",
+          "gain": 0.2487
+        }
+      ],
+      "annual_top5": [
+        {
+          "feature": "hist_recency_weighted",
+          "gain": 6826.3
+        },
+        {
+          "feature": "fy_te",
+          "gain": 6400.4
+        },
+        {
+          "feature": "hist_type_annual",
+          "gain": 2171.0
+        },
+        {
+          "feature": "ak_operating_profit",
+          "gain": 1716.0
+        },
+        {
+          "feature": "hist_cnt_bucket_te",
+          "gain": 1048.1
+        }
+      ]
+    },
+    {
+      "tag": "B_drop_censored",
+      "n_feat": 89,
+      "n_train": 17453,
+      "n_val": 2513,
+      "n_test": 5109,
+      "thresholds": {
+        "global": 0.1982,
+        "annual": 0.2038,
+        "q1": 0.3275
+      },
+      "eval": {
+        "test_full": {
+          "auc": 0.8635,
+          "ap": 0.5403,
+          "f1_opt": 0.5385,
+          "top10_cov": 52.7027,
+          "n": 5109,
+          "pos": 518,
+          "f1": 0.5207
+        },
+        "test_clean": {
+          "auc": 0.8635,
+          "ap": 0.5403,
+          "f1_opt": 0.5385,
+          "top10_cov": 52.7027,
+          "n": 5109,
+          "pos": 518,
+          "f1": 0.5207
+        }
+      },
+      "focus": {
+        "fy_te": {
+          "rank": 12,
+          "gain": 0.1705,
+          "annual_rank": 54
+        },
+        "hist_type_annual": {
+          "rank": 2,
+          "gain": 0.8255,
+          "annual_rank": 1
+        },
+        "hist_recency_weighted": {
+          "rank": 4,
+          "gain": 0.5309,
+          "annual_rank": 3
+        }
+      },
+      "top5": [
+        {
+          "feature": "report_type_te",
+          "gain": 1.0
+        },
+        {
+          "feature": "hist_type_annual",
+          "gain": 0.8255
+        },
+        {
+          "feature": "hist_inquiry_count",
+          "gain": 0.6855
+        },
+        {
+          "feature": "hist_recency_weighted",
+          "gain": 0.5309
+        },
+        {
+          "feature": "ak_operating_profit",
+          "gain": 0.4203
+        }
+      ],
+      "annual_top5": [
+        {
+          "feature": "hist_type_annual",
+          "gain": 4222.4
+        },
+        {
+          "feature": "hist_inquiry_count",
+          "gain": 2295.0
+        },
+        {
+          "feature": "hist_recency_weighted",
+          "gain": 2148.3
+        },
+        {
+          "feature": "ak_operating_profit",
+          "gain": 1803.8
+        },
+        {
+          "feature": "industry_te",
+          "gain": 1037.9
+        }
+      ]
+    },
+    {
+      "tag": "C_oof_te",
+      "n_feat": 89,
+      "n_train": 23502,
+      "n_val": 3377,
+      "n_test": 6843,
+      "thresholds": {
+        "global": 0.2055,
+        "annual": 0.193,
+        "q1": 0.399
+      },
+      "eval": {
+        "test_full": {
+          "auc": 0.9061,
+          "ap": 0.5543,
+          "f1_opt": 0.5425,
+          "top10_cov": 59.2664,
+          "n": 6843,
+          "pos": 518,
+          "f1": 0.5251
+        },
+        "test_clean": {
+          "auc": 0.8708,
+          "ap": 0.5543,
+          "f1_opt": 0.5425,
+          "top10_cov": 52.3166,
+          "n": 5109,
+          "pos": 518,
+          "f1": 0.5251
+        }
+      },
+      "focus": {
+        "fy_te": {
+          "rank": 2,
+          "gain": 0.7537,
+          "annual_rank": 1
+        },
+        "hist_type_annual": {
+          "rank": 4,
+          "gain": 0.3051,
+          "annual_rank": 3
+        },
+        "hist_recency_weighted": {
+          "rank": 1,
+          "gain": 1.0,
+          "annual_rank": 2
+        }
+      },
+      "top5": [
+        {
+          "feature": "hist_recency_weighted",
+          "gain": 1.0
+        },
+        {
+          "feature": "fy_te",
+          "gain": 0.7537
+        },
+        {
+          "feature": "report_type_te",
+          "gain": 0.4918
+        },
+        {
+          "feature": "hist_type_annual",
+          "gain": 0.3051
+        },
+        {
+          "feature": "ak_operating_profit",
+          "gain": 0.2486
+        }
+      ],
+      "annual_top5": [
+        {
+          "feature": "fy_te",
+          "gain": 6349.0
+        },
+        {
+          "feature": "hist_recency_weighted",
+          "gain": 6173.0
+        },
+        {
+          "feature": "hist_type_annual",
+          "gain": 2099.6
+        },
+        {
+          "feature": "ak_operating_profit",
+          "gain": 1601.0
+        },
+        {
+          "feature": "hist_inquiry_count",
+          "gain": 1389.7
+        }
+      ]
+    },
+    {
+      "tag": "D_b_plus_c",
+      "n_feat": 89,
+      "n_train": 17453,
+      "n_val": 2513,
+      "n_test": 5109,
+      "thresholds": {
+        "global": 0.2288,
+        "annual": 0.2173,
+        "q1": 0.3099
+      },
+      "eval": {
+        "test_full": {
+          "auc": 0.869,
+          "ap": 0.5516,
+          "f1_opt": 0.5481,
+          "top10_cov": 52.8958,
+          "n": 5109,
+          "pos": 518,
+          "f1": 0.5254
+        },
+        "test_clean": {
+          "auc": 0.869,
+          "ap": 0.5516,
+          "f1_opt": 0.5481,
+          "top10_cov": 52.8958,
+          "n": 5109,
+          "pos": 518,
+          "f1": 0.5254
+        }
+      },
+      "focus": {
+        "fy_te": {
+          "rank": 9,
+          "gain": 0.2034,
+          "annual_rank": 33
+        },
+        "hist_type_annual": {
+          "rank": 2,
+          "gain": 0.7667,
+          "annual_rank": 1
+        },
+        "hist_recency_weighted": {
+          "rank": 4,
+          "gain": 0.5004,
+          "annual_rank": 3
+        }
+      },
+      "top5": [
+        {
+          "feature": "report_type_te",
+          "gain": 1.0
+        },
+        {
+          "feature": "hist_type_annual",
+          "gain": 0.7667
+        },
+        {
+          "feature": "hist_inquiry_count",
+          "gain": 0.6716
+        },
+        {
+          "feature": "hist_recency_weighted",
+          "gain": 0.5004
+        },
+        {
+          "feature": "ak_operating_profit",
+          "gain": 0.4169
+        }
+      ],
+      "annual_top5": [
+        {
+          "feature": "hist_type_annual",
+          "gain": 3710.1
+        },
+        {
+          "feature": "hist_inquiry_count",
+          "gain": 2581.2
+        },
+        {
+          "feature": "hist_recency_weighted",
+          "gain": 2111.5
+        },
+        {
+          "feature": "ak_operating_profit",
+          "gain": 1761.7
+        },
+        {
+          "feature": "hist_cnt_bucket_te",
+          "gain": 1149.5
+        }
+      ]
+    },
+    {
+      "tag": "E_d_no_fyte",
+      "n_feat": 88,
+      "n_train": 17453,
+      "n_val": 2513,
+      "n_test": 5109,
+      "thresholds": {
+        "global": 0.2425,
+        "annual": 0.28,
+        "q1": 0.3274
+      },
+      "eval": {
+        "test_full": {
+          "auc": 0.8621,
+          "ap": 0.5392,
+          "f1_opt": 0.5351,
+          "top10_cov": 52.5097,
+          "n": 5109,
+          "pos": 518,
+          "f1": 0.5318
+        },
+        "test_clean": {
+          "auc": 0.8621,
+          "ap": 0.5392,
+          "f1_opt": 0.5351,
+          "top10_cov": 52.5097,
+          "n": 5109,
+          "pos": 518,
+          "f1": 0.5318
+        }
+      },
+      "focus": {
+        "hist_type_annual": {
+          "rank": 2,
+          "gain": 0.8526,
+          "annual_rank": 1
+        },
+        "hist_recency_weighted": {
+          "rank": 4,
+          "gain": 0.5377,
+          "annual_rank": 3
+        }
+      },
+      "top5": [
+        {
+          "feature": "report_type_te",
+          "gain": 1.0
+        },
+        {
+          "feature": "hist_type_annual",
+          "gain": 0.8526
+        },
+        {
+          "feature": "hist_inquiry_count",
+          "gain": 0.5476
+        },
+        {
+          "feature": "hist_recency_weighted",
+          "gain": 0.5377
+        },
+        {
+          "feature": "ak_operating_profit",
+          "gain": 0.4315
+        }
+      ],
+      "annual_top5": [
+        {
+          "feature": "hist_type_annual",
+          "gain": 4189.0
+        },
+        {
+          "feature": "hist_inquiry_count",
+          "gain": 2242.1
+        },
+        {
+          "feature": "hist_recency_weighted",
+          "gain": 2169.5
+        },
+        {
+          "feature": "ak_operating_profit",
+          "gain": 1795.3
+        },
+        {
+          "feature": "hist_cnt_bucket_te",
+          "gain": 1063.1
+        }
+      ]
+    },
+    {
+      "tag": "F_d_no_histannual",
+      "n_feat": 88,
+      "n_train": 17453,
+      "n_val": 2513,
+      "n_test": 5109,
+      "thresholds": {
+        "global": 0.2743,
+        "annual": 0.1595,
+        "q1": 0.3474
+      },
+      "eval": {
+        "test_full": {
+          "auc": 0.862,
+          "ap": 0.5349,
+          "f1_opt": 0.5309,
+          "top10_cov": 52.5097,
+          "n": 5109,
+          "pos": 518,
+          "f1": 0.5134
+        },
+        "test_clean": {
+          "auc": 0.862,
+          "ap": 0.5349,
+          "f1_opt": 0.5309,
+          "top10_cov": 52.5097,
+          "n": 5109,
+          "pos": 518,
+          "f1": 0.5134
+        }
+      },
+      "focus": {
+        "fy_te": {
+          "rank": 10,
+          "gain": 0.1791,
+          "annual_rank": 32
+        },
+        "hist_recency_weighted": {
+          "rank": 3,
+          "gain": 0.7475,
+          "annual_rank": 2
+        }
+      },
+      "top5": [
+        {
+          "feature": "report_type_te",
+          "gain": 1.0
+        },
+        {
+          "feature": "hist_inquiry_count",
+          "gain": 0.9185
+        },
+        {
+          "feature": "hist_recency_weighted",
+          "gain": 0.7475
+        },
+        {
+          "feature": "hist_cnt_bucket_te",
+          "gain": 0.4219
+        },
+        {
+          "feature": "ak_operating_profit",
+          "gain": 0.403
+        }
+      ],
+      "annual_top5": [
+        {
+          "feature": "hist_inquiry_count",
+          "gain": 4250.7
+        },
+        {
+          "feature": "hist_recency_weighted",
+          "gain": 2263.3
+        },
+        {
+          "feature": "hist_cnt_bucket_te",
+          "gain": 2116.9
+        },
+        {
+          "feature": "ak_operating_profit",
+          "gain": 1596.4
+        },
+        {
+          "feature": "mkt_amplitude_max_5d",
+          "gain": 669.2
+        }
+      ]
+    }
+  ]
+}
