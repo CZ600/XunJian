@@ -27,13 +27,15 @@
 
 ## 界面
 
-| 任务控制台 | 新建研判任务 |
-| --- | --- |
-| ![任务控制台](docs/images/ui-console.png) | ![新建研判任务](docs/images/ui-new-task.png) |
+<p align="center">
+  <img src="docs/images/ui-console.png" width="49%" alt="任务控制台" />
+  <img src="docs/images/ui-new-task.png" width="49%" alt="新建研判任务" />
+</p>
+<p align="center"><sub>任务控制台 · 新建研判任务</sub></p>
 
-| 风险点列表 | 证据溯源 |
-| --- | --- |
-| ![风险点列表](docs/images/ui-risks.png) | ![证据溯源](docs/images/ui-evidence.png) |
+![风险点列表](docs/images/ui-risks.png)
+
+![证据溯源](docs/images/ui-evidence.png)
 
 每个风险点都可以展开，查看核验判定、事实主张和对应的原文引用。
 

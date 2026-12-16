@@ -29,13 +29,15 @@ Before a conclusion moves on to the next stage, it is broken into fact claims th
 
 The interface is in Chinese.
 
-| Task console | New assessment |
-| --- | --- |
-| ![Task console](docs/images/ui-console.png) | ![New assessment](docs/images/ui-new-task.png) |
+<p align="center">
+  <img src="docs/images/ui-console.png" width="49%" alt="Task console" />
+  <img src="docs/images/ui-new-task.png" width="49%" alt="New assessment" />
+</p>
+<p align="center"><sub>Task console · New assessment</sub></p>
 
-| Risk points | Evidence tracing |
-| --- | --- |
-| ![Risk points](docs/images/ui-risks.png) | ![Evidence tracing](docs/images/ui-evidence.png) |
+![Risk points](docs/images/ui-risks.png)
+
+![Evidence tracing](docs/images/ui-evidence.png)
 
 Every risk point expands to its verification verdict, fact claims and the cited source passages.
 
