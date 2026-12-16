@@ -35,7 +35,7 @@ The interface is in Chinese.
 </p>
 <p align="center"><sub>Task console · New assessment</sub></p>
 
-![Risk points](docs/images/ui-risks.png)
+![Risk hypotheses and risk points](docs/images/ui-risks.png)
 
 ![Evidence tracing](docs/images/ui-evidence.png)
 

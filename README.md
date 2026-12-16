@@ -33,7 +33,7 @@
 </p>
 <p align="center"><sub>任务控制台 · 新建研判任务</sub></p>
 
-![风险点列表](docs/images/ui-risks.png)
+![风险假设与风险点](docs/images/ui-risks.png)
 
 ![证据溯源](docs/images/ui-evidence.png)
 
